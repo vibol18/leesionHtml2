@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css"
+        integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        .grid {
+            width: min(100% - 32px, 1220px);
+            display: grid;
+            margin: auto;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            padding-top: 100px;
+            height: auto;
+        }
+
+        .item-grid {
+            box-shadow: rgba(50, 50, 93, 0.25) 0px 6px 12px -2px, rgba(0, 0, 0, 0.3) 0px 3px 7px -3px;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-around;
+            box-shadow: rgba(17, 12, 46, 0.15) 0px 48px 100px 0px;
+            padding-top: 20px;
+            padding-bottom: 20px;
+            align-items: center;
+            position: fixed;
+            z-index: 1000;
+            width: 100%;
+
+        }
+
+        .navbar #bar {
+            display: none;
+        }
+
+        .menu {
+            display: flex;
+            gap: 20px;
+            list-style: none;
+        }
+
+        .menu li a {
+            text-decoration: none;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+
+        .name {
+            font-size: 190%;
+            font-weight: bold;
+            text-transform: uppercase;
+            color: gray;
+            display: flex;
+        }
+
+        .icon {
+            display: flex;
+            gap: 30px;
+        }
+
+        .products {
+            box-shadow: rgba(50, 50, 93, 0.25) 0px 2px 5px -1px, rgba(0, 0, 0, 0.3) 0px 1px 3px -1px;
+        }
+
+        .products .name {
+            font-weight: normal;
+            font-size: 10px;
+
+        }
+
+
+        @media screen and (max-width:576px) {
+            .grid {
+                display: grid;
+                grid-template-columns: 1fr;
+            }
+
+            .navbar #bar {
+                display: block;
+            }
+
+            .icon>i {
+                display: flex;
+                margin-left: 10px;
+                font-size: 20px;
+            }
+
+            .menu {
+                display: none;
+            }
+
+            .icon {
+                display: flex;
+                gap: 10px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar">
+
+        <ul class="menu">
+            <li><a href="">Home</a></li>
+            <li><a href="">About</a></li>
+            <li><a href="">Contact</a></li>
+            <li><a href="">Product</a></li>
+        </ul>
+
+        <div class="name">
+            <i class="fa-solid fa-bars" id="bar"></i>
+            Reak Shop
+        </div>
+        <div class="icon">
+            <i class="fa-solid fa-circle-user"></i>
+            <i class="fa-solid fa-truck"></i>
+            <i class="fa-solid fa-envelope"></i>
+        </div>
+    </nav>
+    <div class="grid">
+        <div class="item-grid">
+           
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJRDrp3RH7vH1QCfEcaI_CkWnCcJFRZVg5AYnA0-ODUnUtpFt4fUkFaEw&s=10"
+                    alt="">
+                <div class="name">
+                    Ogx Shampoo
+                </div>
+                <p class="price">$20</p>
+                <div class="button">
+                    <button>View</button>
+                    <button>Add To Cart</button>
+                </div>
+        </div>
+
+         <div class="item-grid">
+           
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJRDrp3RH7vH1QCfEcaI_CkWnCcJFRZVg5AYnA0-ODUnUtpFt4fUkFaEw&s=10"
+                    alt="">
+                <div class="name">
+                    Ogx Shampoo
+                </div>
+                <p class="price">$20</p>
+                <div class="button">
+                    <button>View</button>
+                    <button>Add To Cart</button>
+                </div>
+        </div>
+
+         <div class="item-grid">
+           
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJRDrp3RH7vH1QCfEcaI_CkWnCcJFRZVg5AYnA0-ODUnUtpFt4fUkFaEw&s=10"
+                    alt="">
+                <div class="name">
+                    Ogx Shampoo
+                </div>
+                <p class="price">$20</p>
+                <div class="button">
+                    <button>View</button>
+                    <button>Add To Cart</button>
+                </div>
+        </div>
+
+         <div class="item-grid">
+           
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJRDrp3RH7vH1QCfEcaI_CkWnCcJFRZVg5AYnA0-ODUnUtpFt4fUkFaEw&s=10"
+                    alt="">
+                <div class="name">
+                    Ogx Shampoo
+                </div>
+                <p class="price">$20</p>
+                <div class="button">
+                    <button>View</button>
+                    <button>Add To Cart</button>
+                </div>
+        </div>
+
+         <div class="item-grid">
+           
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJRDrp3RH7vH1QCfEcaI_CkWnCcJFRZVg5AYnA0-ODUnUtpFt4fUkFaEw&s=10"
+                    alt="">
+                <div class="name">
+                    Ogx Shampoo
+                </div>
+                <p class="price">$20</p>
+                <div class="button">
+                    <button>View</button>
+                    <button>Add To Cart</button>
+                </div>
+        </div>
+
+         <div class="item-grid">
+           
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJRDrp3RH7vH1QCfEcaI_CkWnCcJFRZVg5AYnA0-ODUnUtpFt4fUkFaEw&s=10"
+                    alt="">
+                <div class="name">
+                    Ogx Shampoo
+                </div>
+                <p class="price">$20</p>
+                <div class="button">
+                    <button>View</button>
+                    <button>Add To Cart</button>
+                </div>
+        </div>
+
+         <div class="item-grid">
+           
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJRDrp3RH7vH1QCfEcaI_CkWnCcJFRZVg5AYnA0-ODUnUtpFt4fUkFaEw&s=10"
+                    alt="">
+                <div class="name">
+                    Ogx Shampoo
+                </div>
+                <p class="price">$20</p>
+                <div class="button">
+                    <button>View</button>
+                    <button>Add To Cart</button>
+                </div>
+        </div>
+
+         <div class="item-grid">
+           
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJRDrp3RH7vH1QCfEcaI_CkWnCcJFRZVg5AYnA0-ODUnUtpFt4fUkFaEw&s=10"
+                    alt="">
+                <div class="name">
+                    Ogx Shampoo
+                </div>
+                <p class="price">$20</p>
+                <div class="button">
+                    <button>View</button>
+                    <button>Add To Cart</button>
+                </div>
+        </div>
+
+         <div class="item-grid">
+           
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJRDrp3RH7vH1QCfEcaI_CkWnCcJFRZVg5AYnA0-ODUnUtpFt4fUkFaEw&s=10"
+                    alt="">
+                <div class="name">
+                    Ogx Shampoo
+                </div>
+                <p class="price">$20</p>
+                <div class="button">
+                    <button>View</button>
+                    <button>Add To Cart</button>
+                </div>
+        </div>  
+       
+    </div>
+</body>
+
+</html>
