@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+</body>
+<script>
+    //declare name age gender
+    let id = Number(prompt("Enter ID"))
+    let names = prompt("Enter Name:")
+    let age = Number(prompt("Enter Age"))
+    let gender = prompt("Enter Gender:")
+    let image = prompt("Enter Image Url")
+    //input output process
+    // let names = prompt("Input Ur name:")
+    document.write(`
+    <table border="1">
+        <tr>
+            <th>Id</th>
+            <th>Name</th>
+            <th>Age</th>
+            <th>Gender</th>
+            <th>Imag</th>
+        </tr>
+
+        <tr>
+            <td>${id.toFixed(2)}</td>
+            <td>${names}</td>
+            <td>${age}</td>
+            <td>${gender}</td>
+            <td><img src="${image}" width="30px"></td>
+        </tr>
+    </table>
+    `)
+</script>
+
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+<script>
+    //Destructuring Assignment
+    //Array
+    let number = [1,2,4]
+    const [a,b,c] = number
+    console.log(a);
+    console.log(b);
+    console.log(c);
+    const [first,,second] = number
+    console.log(first);
+    console.log(second);
+    //object 
+    const person = {
+    name:"dara",
+    age:40,
+    gender:"male"
+    }
+    const {name,age,gender} = person
+    document.write(
+    `
+    My name Is${name}
+    <p>i'm ${age} year old</p>
+    <p>${gender}</p>
+    `)
+</script>
+</html>

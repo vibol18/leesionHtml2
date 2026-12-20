@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+<script>
+    
+    let age = Number(prompt("Enter Age:"))
+    //replace if else
+    let Result = (age >= 18) ? "Adult" : "Too Young";
+    document.write(Result)
+
+    //ternary replace if else-if else
+    let score = Number(prompt("Enter Score"))
+    let CheckScore = (score >= 90) ? "A":
+                     (score >= 80) ? "B":
+                     (score >= 70) ? "C":
+                     (score >= 60) ? "D":
+                     (score >= 60) ? "E": "Field";
+    document.write(CheckScore)
+</script>
+</html>

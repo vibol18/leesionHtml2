@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+</head>
+<style>
+    .hide-scrollbar {
+        scrollbar-width: none;
+    }
+
+    .hide-scrollbar::-webkit-scrollbar {
+        display: none;
+    }
+
+    .card img {
+        width: 300px;
+        height: 300px;
+        object-fit: cover;
+        border-radius: 10px;
+    }
+
+    nav ul li a {
+        text-decoration: none;
+        text-transform: uppercase;
+        font-weight: bold;
+    }
+
+    svg {
+        width: 30px;
+        height: 20px;
+    }
+
+    .container {
+        padding-top: 100px;
+    }
+</style>
+
+
+<body>
+
+    <nav class="shadow-lg p-2 d-flex bg-light justify-content-around align-items-center position-fixed top-0 w-100"
+        style="z-index: 1000;"">
+        <ul class=" d-flex list-unstyled mt-3 gap-5">
+        <li><a href="./Overflow.html">Home</a></li>
+        <li><a href="">Blog</a></li>
+        <li><a href="">Contact</a></li>
+        <li><a href="">Halp</a></li>
+        </ul>
+
+        <div class="logo fs-3 fw-bold">Shoping Mall</div>
+
+        <div class="icon gap-3">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-truck"
+                viewBox="0 0 16 16">
+                <path
+                    d="M0 3.5A1.5 1.5 0 0 1 1.5 2h9A1.5 1.5 0 0 1 12 3.5V5h1.02a1.5 1.5 0 0 1 1.17.563l1.481 1.85a1.5 1.5 0 0 1 .329.938V10.5a1.5 1.5 0 0 1-1.5 1.5H14a2 2 0 1 1-4 0H5a2 2 0 1 1-3.998-.085A1.5 1.5 0 0 1 0 10.5zm1.294 7.456A2 2 0 0 1 4.732 11h5.536a2 2 0 0 1 .732-.732V3.5a.5.5 0 0 0-.5-.5h-9a.5.5 0 0 0-.5.5v7a.5.5 0 0 0 .294.456M12 10a2 2 0 0 1 1.732 1h.768a.5.5 0 0 0 .5-.5V8.35a.5.5 0 0 0-.11-.312l-1.48-1.85A.5.5 0 0 0 13.02 6H12zm-9 1a1 1 0 1 0 0 2 1 1 0 0 0 0-2m9 0a1 1 0 1 0 0 2 1 1 0 0 0 0-2" />
+            </svg>
+
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-bag-check"
+                viewBox="0 0 16 16">
+                <path fill-rule="evenodd"
+                    d="M10.854 8.146a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708 0l-1.5-1.5a.5.5 0 0 1 .708-.708L7.5 10.793l2.646-2.647a.5.5 0 0 1 .708 0" />
+                <path
+                    d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1m3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4zM2 5h12v9a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1z" />
+            </svg>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                class="bi bi-bag-heart-fill" viewBox="0 0 16 16">
+                <path
+                    d="M11.5 4v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4zM8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1m0 6.993c1.664-1.711 5.825 1.283 0 5.132-5.825-3.85-1.664-6.843 0-5.132" />
+            </svg>
+
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-search"
+                viewBox="0 0 16 16">
+                <path
+                    d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001q.044.06.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1 1 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0" />
+            </svg>
+        </div>
+    </nav>
+    <div class="container mt-5">
+
+        <div id="carouselStacked" class="carousel slide">
+
+            <div class="carousel-inner rounded-5">
+                <div class="carousel-item active">
+                    <img src="https://images.unsplash.com/photo-1657812159075-7f0abd98f7b8?q=80&w=1277&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                        class="d-block w-100" alt="...">
+                </div>
+                <div class="carousel-item">
+                    <img src="https://media.istockphoto.com/id/2292922291/photo/excited-asian-girl-holding-shopping-bags-and-credit-card-isolated-over-light-blue-background.jpg?s=2048x2048&w=is&k=20&c=U-ef-lqpAkxCLXLO-U8-DiwLocHiWPu3YqrhtqMaTM0="
+                        class="d-block w-100" alt="...">
+                </div>
+                <div class="carousel-item">
+                    <img src="https://media.istockphoto.com/id/2244787509/photo/shopping-bags-sale-label-boxes-and-cart-symbolize-online-marketplace-services-that-handle.jpg?s=2048x2048&w=is&k=20&c=4Qkb74F5tzyChYoDgDgfzHXMaHw6kjM2uLsCfRbEYnQ="
+                        class="d-block w-100" alt="...">
+                </div>
+            </div>
+        </div>
+        <div class="d-flex justify-content-between mt-5">
+            <p class="fw-bold fs-5">Top products</p>
+            <p class="fw-bold fs-5">view More>></p>
+        </div>
+        <div class="box d-flex overflow-x-auto hide-scrollbar gap-3">
+            <div class="flex-shrink-0">
+            </div>
+            <div class="flex-shrink-0">
+                <section class="card p-2" style="max-width: 320px">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoa3i01kqvlyX81zP7bibjpnh5g26CPiVB8EH5tr77NjALMcENutSotpKZ&s=10"
+                        class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h4 class="card-title">Card title</h4>
+                        <p class="card-text text-truncate">Some quick example text to build on the card title and make
+                            up the bulk of
+                            the card’s content.</p>
+
+                        <div class="d-flex justify-content-evenly">
+                            <button class="btn btn-info">Add To Cart</button>
+                            <button class="btn btn-secondary">View</button>
+                        </div>
+                    </div>
+
+                </section>
+            </div>
+
+
+            <div class="flex-shrink-0">
+                <section class="card p-2" style="max-width: 320px">
+                    <img src="https://images.unsplash.com/photo-1602143407151-7111542de6e8?q=80&amp;w=687&amp;auto=format&amp;fit=crop&amp;ixlib=rb-4.1.0&amp;ixid=NHwxMjA3fDA%3D"
+                        class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h4 class="card-title">Card title</h4>
+                        <p class="card-text text-truncate">Some quick example text to build on the card title and make
+                            up the bulk of
+                            the card’s content.</p>
+                        <div class="d-flex justify-content-evenly">
+                            <button class="btn btn-info">Add To Cart</button>
+                            <button class="btn btn-secondary"><a href="./ViewDetail.html">View</a></button>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <div class="flex-shrink-0">
+                <section class="card p-2" style="max-width: 320px">
+                    <img src="https://images.pexels.com/photos/30836145/pexels-photo-30836145/free-photo-of-elevate-your-makeup-game-with-e-l-f-power-grip-primer.jpeg?cs=tinysrgb&dpr=1&w=500"
+                        class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h4 class="card-title">Card title</h4>
+                        <p class="card-text text-truncate">Some quick example text to build on the card title and make
+                            up the bulk of
+                            the card’s content.</p>
+                        <div class="d-flex justify-content-evenly">
+                            <button class="btn btn-info">Add To Cart</button>
+                            <button class="btn btn-secondary">View</button>
+                        </div>
+                    </div>
+                </section>
+            </div>
+            <div class="flex-shrink-0">
+                <section class="card p-2" style="max-width: 320px">
+                    <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                        class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h4 class="card-title">Card title</h4>
+                        <p class="card-text text-truncate">Some quick example text to build on the card title and make
+                            up the bulk of
+                            the card’s content.</p>
+                        <div class="d-flex justify-content-evenly">
+                            <button class="btn btn-info">Add To Cart</button>
+                            <button class="btn btn-secondary">View</button>
+                        </div>
+                    </div>
+                </section>
+            </div>
+            <div class="flex-shrink-0">
+                <section class="card p-2" style="max-width: 320px">
+                    <img src="https://plus.unsplash.com/premium_photo-1679913792906-13ccc5c84d44?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                        class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h4 class="card-title">Card title</h4>
+                        <p class="card-text text-truncate">Some quick example text to build on the card title and make
+                            up the bulk of
+                            the card’s content.</p>
+                        <div class="d-flex justify-content-evenly">
+                            <button class="btn btn-info">Add To Cart</button>
+                            <button class="btn btn-secondary">View</button>
+                        </div>
+                    </div>
+                </section>
+            </div>
+            <div class="flex-shrink-0">
+                <section class="card p-2" style="max-width: 320px">
+                    <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?q=80&w=1099&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                        class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h4 class="card-title">Card title</h4>
+                        <p class="card-text text-truncate">Some quick example text to build on the card title and make
+                            up the bulk of
+                            the card’s content.</p>
+                        <div class="d-flex justify-content-evenly">
+                            <button class="btn btn-info">Add To Cart</button>
+                            <button class="btn btn-secondary">View</button>
+                        </div>
+                    </div>
+                </section>
+            </div>
+            <div class="flex-shrink-0">
+                <section class="card p-2" style="max-width: 320px">
+                    <img src="https://plus.unsplash.com/premium_photo-1670537994863-5ad53a3214e0?q=80&w=735&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                        class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h4 class="card-title">Card title</h4>
+                        <p class="card-text text-truncate">Some quick example text to build on the card title and make
+                            up the bulk of
+                            the card’s content.</p>
+                        <div class="d-flex justify-content-evenly">
+                            <button class="btn btn-info">Add To Cart</button>
+                            <button class="btn btn-secondary">View</button>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <div class="flex-shrink-0">
+                <section class="card p-2" style="max-width: 320px">
+                    <img src="https://images.unsplash.com/photo-1564466809058-bf4114d55352?q=80&w=686&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                        class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h4 class="card-title">Card title</h4>
+                        <p class="card-text text-truncate">Some quick example text to build on the card title and make
+                            up the bulk of
+                            the card’s content.</p>
+                        <div class="d-flex justify-content-evenly">
+                            <button class="btn btn-info">Add To Cart</button>
+                            <button class="btn btn-secondary">View</button>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+
+            <div class="flex-shrink-0">
+                <section class="card p-2" style="max-width: 320px">
+                    <img src="https://images.unsplash.com/photo-1572635196237-14b3f281503f?q=80&w=880&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                        class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h4 class="card-title">Card title</h4>
+                        <p class="card-text text-truncate">Some quick example text to build on the card title and make
+                            up the bulk of
+                            the card’s content.</p>
+                        <div class="d-flex justify-content-evenly">
+                            <button class="btn btn-info">Add To Cart</button>
+                            <button class="btn btn-secondary">View</button>
+                        </div>
+                    </div>
+                </section>
+            </div>
+            <div class="flex-shrink-0">
+                <section class="card p-2" style="max-width: 320px">
+                    <img src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?q=80&w=764&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                        class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h4 class="card-title">Card title</h4>
+                        <p class="card-text text-truncate">Some quick example text to build on the card title and make
+                            up the bulk of
+                            the card’s content.</p>
+                        <div class="d-flex justify-content-evenly">
+                            <button class="btn btn-info">Add To Cart</button>
+                            <button class="btn btn-secondary">View</button>
+                        </div>
+                    </div>
+                </section>
+            </div>
+            <div class="flex-shrink-0">
+                <section class="card p-2" style="max-width: 320px">
+                    <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                        class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h4 class="card-title">Card title</h4>
+                        <p class="card-text text-truncate">Some quick example text to build on the card title and make
+                            up the bulk of
+                            the card’s content.</p>
+                        <div class="d-flex justify-content-evenly">
+                            <button class="btn btn-info">Add To Cart</button>
+                            <button class="btn btn-secondary">View</button>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+</body>
+<script>
+    //obk\ject
+    let user ={
+        names:"Dara",
+        age:19,
+        gender:"Male"
+    }
+    document.write(
+    `
+    <b>${user.names}</b>
+    <p>${user.gender}</p>
+    <p>${user.age}</p>
+    `)
+    const users = [
+        {
+            names:"Makara",
+            age:20,
+            gender:"Male",
+            address:{
+                street:"2002",
+                city:"phnom penh"
+            }
+        },
+        {
+            names:"Somnang",
+            age:20,
+            gender:"Male",
+              address:{
+                street:"2002",
+                city:"phnom penh"
+            }
+        },
+        {
+            names:"Sokha",
+            age:20,
+            gender:"Female",
+              address:{
+                street:"2002",
+                city:"phnom penh"
+            }
+        },
+    ]
+
+    users.forEach((element)=>{
+        document.write(`
+        <p>${element.names}</p>
+        <p>${element.age}</p>
+        <p>${element.gender}</p>
+        <p>${element.address.city}</p>
+        <p>${element.address.street}</p>
+        `)
+    })
+    
+</script>
+</html>

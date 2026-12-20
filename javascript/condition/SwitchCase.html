@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+<script>
+    let balance = 500;
+    let deposit_balance;
+    let password;
+    let withdraw_balance;
+    let option = Number(prompt("Enter Option"));
+    switch(option){
+        case 1:{
+            document.write("Deposit");
+            document.write("<br>")
+            deposit_balance = Number(prompt("Enter Balance To Deposit"))
+            if(deposit_balance <=0){
+                document.write("ot luy dak phg jng dak dear")
+                 document.write("<br>")
+            }else{
+                password = prompt("Dak password mk bro")
+                document.write("<br>")
+                if(password == "1234"){
+                    balance+=deposit_balance
+                }else{
+                    document.write("bro eng yk account ke mk Dak luy men")
+                }
+            }
+            break;
+        }
+        case 2:{
+            document.write('Withdraw');
+             document.write("<br>")
+             withdraw_balance= Number(prompt("Enter Ammount u want to dork"))
+             if(withdraw_balance >= balance){
+                document.write("Luy ot krob kkor mnos ot krob")
+                document.write("<br>")
+             }else{
+                if(password == "1234"){
+                    balance-=withdraw_balance
+                }else{
+                    document.write("bro eng yk account ke mk dork luy men")
+                }
+             }
+            break;
+        }
+        case 3:{
+            document.write("PayBYQR")
+            break;
+        }
+        default:{
+            document.write("invalide option")
+            break;
+        }
+    }
+    document.write("<br>")
+    document.write("Your Current Balance ",balance)
+
+</script>
+</html>
