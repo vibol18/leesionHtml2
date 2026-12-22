@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+<script>
+    //for in
+    let num = [10,65,35,88]
+    for(n in num){
+        console.log(n)
+    }
+    //for
+    for (n of num){
+        console.log(n)
+    }
+    const users = [
+        {
+            id:1,
+            name:"dara",
+            age:20,
+            address:{
+                street:"2004",
+            }
+            
+
+        },
+        {
+            id:2,
+            name:"Jamesok",
+            age:20,
+            address:{
+                street:"2004",
+            }
+        }
+    ];
+    //1 element
+     //index
+    //array
+    function output(){
+        users.forEach(u=>{
+        document.write(`
+        <b>${u.id}</b>
+        <b>${u.name}</b>
+        <p>${u.age}</p>
+        <p>${u.address.street}</p>
+        `)
+    })
+    }
+    output()
+
+
+
+    let numbers = [1,5,27,3,8]
+    let result = numbers.map(n=> n*3)
+    console.log(result);
+
+    let number = [4,7,9,42,8]
+    let result2 = number.map(nums=> nums+5)
+    console.log(result2);
+
+    const products =[
+        {
+            id:1,
+            name:"coca",
+            price:0.50,
+            stock:27,
+            category:{
+                name:"drink"
+            }
+        },
+         {
+            id:2,
+            name:"Sting",
+            price:0.50,
+            stock:27,
+            category:{
+                name:"drink"
+            }
+        },
+        {
+            id:3,
+            name:"Vigor",
+            price:0.50,
+            stock:27,
+            category:{
+                name:"drink"
+            }
+        }
+    ]
+    let search = prompt("Enter product name")
+    const result3 = products.filter(p => p.name == search)
+    result3.forEach(p=>{
+        document.write(`
+         <p>${p.id}</p>
+         <p>${p.name}</p>
+        `)
+    })
+    console.log(result3);
+    //fillter for delete
+</script>
+</html>

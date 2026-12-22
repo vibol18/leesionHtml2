@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .id{
+            font-weight: 700;
+            background-color: red;
+        }
+    </style>
+</head>
+<body>
+    <div id="test">Hello Phireak</div>
+    <div id="text"></div>
+    <div id="output"></div>
+</body>
+<script>
+    document.getElementById("test").innerText="Hello Javascript"
+    document.getElementById("text").innerHTML = "<b>B sl soy</b>"
+    const users = [
+        {
+            id:1,
+            name:"dara",
+            image:"https://cdn-icons-png.magnific.com/256/6997/6997662.png?semt=ais_white_label",
+            age:20,
+            address:{
+                street:"2004",
+            }
+        },
+        {
+
+            id:2,
+            name:"Jamesok",
+            image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXMTJC9IPOp6XVbJdLuFIEizwSRwbAAcjdy_sXAlI0XegLqYjrKSRqcuQ&s=10",
+            age:20,
+            address:{
+                street:"2004",
+            }
+        }
+    ];
+    function output(){
+        users.forEach(u=>{
+        document.getElementById("output").innerHTML+=`
+        <b class="id">${u.id}</b>
+        <b>${u.name}</b>
+        <p>${u.age}</p>
+        <img src="${u.image}">
+        <p>${u.address.street}</p>
+        `
+    })
+    }
+    output()
+</script>
+</html>
