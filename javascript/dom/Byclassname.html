@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="text"></div>
+    <div class="text"></div>
+    <div class="text"></div>
+</body>
+<script>
+    const txt  = document.getElementsByClassName('text')
+    txt[0].innerText="Hello"
+    txt[1].innerText="Hi"
+    txt[2].innerText="Hi"
+
+    for(let i = 0; i<txt.length;i++){
+        txt[i].style.color="blue"
+        txt[i].style.fontWeight="bold"
+    }
+</script>
+</html>

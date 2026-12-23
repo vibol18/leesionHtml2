@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p>Banana</p>
+    <p>Apple</p>
+    <p>Mango</p>
+    <button onclick="change()">Click Change</button>
+</body>
+<script>
+    const paragraph = document.getElementsByTagName('p')
+    function change(){
+        paragraph[0].innerText ="Test"
+        paragraph[1].innerText ="Hello"
+        paragraph[2].innerText ="I'm nik ke"
+    }
+</script>
+</html>

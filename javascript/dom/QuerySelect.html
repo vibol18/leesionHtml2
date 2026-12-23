@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="text"></div>
+    <div id="test"></div>
+    <p>Hello</p>
+    <h1></h1>
+    <del></del>
+</body>
+  <script>
+    let txt = document.querySelector(".text")
+    //
+    let tag = document.querySelectorAll('p,h1,del')
+    let test = document.querySelector("#test")
+    txt.innerHTML="<b>Hello from Text Class</b>"
+    test.innerHTML +="<del>Hello from test id</del>"
+    tag.forEach((t)=>{
+        t.style.color="red"
+        //same text different tag
+        t.innerHTML="Hello"
+    })
+  </script>
+</html>
