@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
     <style>
         .id{
             font-weight: 700;
@@ -19,6 +20,8 @@
 <script>
     document.getElementById("test").innerText="Hello Javascript"
     document.getElementById("text").innerHTML = "<b>B sl soy</b>"
+    document.getElementById("text").style.color="blue"
+    document.getElementById("text").style.backgroundColor="black"
     const users = [
         {
             id:1,
@@ -30,7 +33,6 @@
             }
         },
         {
-
             id:2,
             name:"Jamesok",
             image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXMTJC9IPOp6XVbJdLuFIEizwSRwbAAcjdy_sXAlI0XegLqYjrKSRqcuQ&s=10",
@@ -43,11 +45,11 @@
     function output(){
         users.forEach(u=>{
         document.getElementById("output").innerHTML+=`
-        <b class="id">${u.id}</b>
-        <b>${u.name}</b>
+        <b class="id fw-bold">${u.id}</b>
+        <b >${u.name}</b>
         <p>${u.age}</p>
-        <img src="${u.image}">
-        <p>${u.address.street}</p>
+        <img src="${u.image}" class="object-fit-cover rounded-circle shadow-lg">
+        <p class="bg-dark text-light fw-bold w-25">${u.address.street}</p>
         `
     })
     }

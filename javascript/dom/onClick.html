@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p onclick="helloWorld()" style="cursor: pointer;">Hello</p>
+    <p onclick="cancel()" style="cursor: pointer;">cancel</p>
+    <div id="output" ></div>
+</body>
+<script>
+    const out = document.getElementById("output")
+    function helloWorld(){
+        out.innerText ="Bro minh click ey"
+        out.style.color="Green"
+    }
+    function cancel(){
+        out.innerText =""
+    }
+
+</script>
+</html>
